@@ -1,0 +1,472 @@
+body{
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header {
+    background-color:#27296d;
+    background-blend-mode:lighten;
+    backface-visibility: visible;
+    height: 250px;
+    border: magenta 2px solid;
+    padding: 10px;
+    margin-bottom: 7px;
+    margin-top: 20px;
+    margin-left: 60px;
+    margin-right: 60px;
+    
+}
+
+.dochead{
+
+    height: 250px;
+    padding: 10px;
+    margin-bottom: 7px;
+    margin-top: 20px;
+    margin-left: 60px;
+    margin-right: 60px;
+    
+}
+.navbar{
+    background-color:#5e63b6;
+    background-blend-mode: soft-light;
+    height: 80px;
+    border: magenta 2px solid;
+    padding: 10px;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.docnavbar{
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+h1{
+    font-family:'Times New Roman', Times, serif;
+    color: white;
+    font-weight: 900;
+    font-style: italic;
+    text-align:center;
+    text-decoration: double;
+    vertical-align: bottom;
+    text-shadow: 2px 2px 15px mediumorchid;
+}
+.btn{
+    display: inline;
+    float: right;
+    height: 40px;
+    width: 150px;
+    margin: 10px;
+    background-color: white;
+    color: blue;
+    border: 3px solid;
+    border-color: magenta;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.srchbtn{
+    display: inline;
+    float: right;
+    height: 40px;
+    width: 150px;
+    font-family:'Times New Roman', Times, serif;
+  color: black;
+  font-style: italic;
+  font-size:x-large;
+  font-weight: 600;
+  text-shadow: 2px 2px 10px mediumorchid;
+}
+
+ul {
+  list-style-type: none;
+  height: 50px;
+  width: 100%;
+  overflow:hidden;
+  background-color:#5e63b6;
+  display: flex;
+  margin-bottom: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.doclist{
+  list-style-type: none;
+  height: 70px;
+  width: 100%;
+  overflow:hidden;
+  display: flex;
+  justify-content: center; /* centers items horizontally */
+  align-items: center;     /* centers vertically */
+  background: none;
+}
+
+ul li {
+
+  display: inline-block;
+  background-color: #5e63b6;
+  text-align: center;
+  margin-right: 15px;
+  margin-left: 15px;
+  font-family:'Times New Roman', Times, serif;
+  color: white;
+  font-style: italic;
+  font-size:x-large;
+  font-weight: 400;
+  text-shadow: 2px 2px 10px mediumorchid;
+}
+
+.docitem{
+
+  text-align: center;
+  background: none;
+  margin-right: 15px;
+  margin-left: 15px;
+  font-family:'Times New Roman', Times, serif;
+  color: black;
+  font-style: italic;
+  font-size:x-large;
+  font-weight: 600;
+  text-shadow: 2px 2px 10px mediumorchid;
+}
+
+ul li a {
+  text-align: center;
+  color: white;
+  text-align: center;
+  font-style:Georgia, 'Times New Roman', Times, serif; ;
+  padding: 14px 16px;
+  text-decoration: none;  
+  text-shadow: 2px 2px 10px mediumorchid;
+}
+
+ul li a:hover {
+  background-color: white;
+  color: #5e63b6;
+}
+main{
+    background-color: #a393eb;
+    height: 1500px;
+    border: magenta 2px solid;
+    padding: 10px;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.docmain{
+    background:none;
+    border: none;
+    height: 500px;
+    padding: 10px;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+h3{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 900;
+    font-style: italic;
+    text-shadow: 3px 3px 10px black;
+    text-align:center;
+}
+.card{
+    background-color: orchid;
+    height: 400px;
+    width: 1000px;
+    border-radius: 1%;
+    border: 1px solid blue;
+    align-self: center;
+    margin-left: 180px;
+
+}
+pre{
+    font-weight: 700;
+    font-style: italic;
+}
+.card-link{
+  display: inline;
+  float: right;
+  text-align: center;
+  color: white;
+  font-style:Georgia, 'Times New Roman', Times, serif; ;
+  padding: 14px 16px;
+  font-size: xx-large;
+  text-decoration: none; 
+}
+.card-link1{
+  display: inline;
+  float:right;
+  text-align: center;
+  color: white;
+  font-style:Georgia, 'Times New Roman', Times, serif; ;
+  font-size: large;
+  text-decoration: none; 
+  font-weight: 400;
+  text-shadow: 1px 1px 5px mediumorchid;
+}
+.card1{
+    background-color: orchid;
+    height: 300px;
+    width: 200px;
+    border-radius: 2%;
+    border: 1px solid blue;
+    padding: 10px;
+}
+h4{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 900;
+    font-style: italic;
+    text-shadow: 3px 3px 10px black;
+    text-align:center;
+}
+h5{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-style: italic;
+    text-shadow: 3px 3px 10px black;
+    text-align:center;
+}
+.card2{
+    background-color: orchid;
+    height: 250px;
+    width: 1200px;
+    border-radius: 1%;
+    border: 1px solid blue;
+    align-self: center;
+    margin-left: 80px;
+}
+.card-link2{
+  display: inline;
+  float:right;
+  text-align: left;
+  color: white;
+  font-style:Georgia, 'Times New Roman', Times, serif; ;
+  font-size:xx-large;
+  text-decoration: none; 
+  font-weight: 400;
+  text-shadow: 1px 1px 5px mediumorchid;
+  margin-right: 50px;
+  font-style: italic;
+
+}
+p{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 500;
+    font-style: italic;
+    text-shadow: 3px 3px 10px black;
+    text-align:center;
+}
+
+
+#legendstyle{
+    font-family:'Times New Roman', Times, serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: large;
+    text-shadow: 1px 1px 5px black;
+    text-align:center;
+}
+#field1{
+            border: 1px solid black;
+            padding: 10px;
+            margin: 0;
+}
+#submitL{
+    background-color: orchid;
+    color: black;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 400;
+    border-radius: 8%;
+}
+
+#submitS{
+    background-color: orchid;
+    color: black;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 400;
+    border-radius: 8%;
+}
+
+#srchbtn{
+    background-color: orchid;
+    color: black;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 400;
+    border-radius: 8%;
+}
+
+#submit{
+    background-color: orchid;
+    color: black;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 400;
+    border-radius: 8%;
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.popup.show {
+  display: flex;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 8px;
+  position: relative;
+  max-height: 80vh;     /* 🔑 limit height */
+  overflow-y: auto; 
+
+}
+
+.form {
+  display: none;
+}
+
+.form.active {
+  display: block;
+}
+
+.close-btn {
+  position:absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+option{
+  font-family:'Times New Roman', Times, serif;
+  color: black;
+  font-style: italic;
+}
+
+.card-slider {
+  width: 100%;
+  overflow: hidden;
+  border: 2px solid black;
+  border-radius: 12px;
+  background: #f8f9fa;
+  padding: 15px 0;
+}
+
+.slider-track {
+  display: flex;
+  width: max-content;
+  animation: scrollLeft 15s linear infinite;
+}
+
+.doc-card {
+  min-width: 280px;
+  margin: 0 15px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  text-align: center;
+  font-weight: 600;
+  font-size: x-large;
+}
+
+/* animation */
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* pause on hover */
+.card-slider:hover .slider-track {
+  animation-play-state: paused;
+}
+#bookbutton{
+    height: 100px;
+    width: 300px;
+    font-size: xx-large;
+    font-weight: 900;
+    font-family:'Times New Roman', Times, serif;
+    font-style: italic;
+    border: magenta 2px solid;
+    border-radius:50% ;
+    background-color: gray;
+    text-shadow: 3px 3px 10px orchid;
+
+}
+.appointmentpopup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.appointmentpopup.show {
+  display: flex;
+}
+
+.appointmentpopup-content {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 8px;
+  position: relative;
+  max-height: 80vh;     /* 🔑 limit height */
+  overflow-y: auto; 
+
+}
+
+.form1 {
+  display: none;
+}
+
+.form1.active {
+  display: block;
+}
+
+#consultnowbtn{
+    background-color:rgb(0, 183, 255);
+    color: white;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 400;
+    border-radius: 8%;
+}
+
+.vid{
+    display: inline-block;
+    height: 800px;
+    width: 50%;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
